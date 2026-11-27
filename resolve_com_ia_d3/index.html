@@ -939,7 +939,7 @@
 <script>
   /* Link do checkout: só o botão data-cta="checkout" (cartão da oferta) leva à Hotmart e
      dispara o InitiateCheckout. Os demais rolam até a oferta. */
-  var CHECKOUT_URL = 'https://pay.hotmart.com/H107649934R?bid=1789770306058';
+  var CHECKOUT_URL = 'https://pay.hotmart.com/H107649934R?off=13swg88q&checkoutMode=10&bid=1795748190393';
   document.querySelectorAll('[data-cta="checkout"]').forEach(function (b) {
     b.setAttribute('href', CHECKOUT_URL);
     b.addEventListener('click', function () { if (typeof window.fbq === 'function') window.fbq('track', 'InitiateCheckout'); });
