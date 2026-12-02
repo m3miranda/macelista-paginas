@@ -25,6 +25,6 @@ Versão para teste contra a D3, que continua no ar sem mudanças. A H1 é a mesm
 - Topo já é a oferta: preço de hoje, âncora do lote final, barra do lote, botão de compra e as três dúvidas mais abertas no FAQ (garantia, gravação, certificado).
 - Ordem: topo-oferta, prova (vídeos e prints), o que você monta no sábado, para quem é, oferta, quem conduz, FAQ na ordem do Clarity.
 - Saíram: dores, virada, comparativo, antes e depois, "A decisão" e a onda do topo.
-- Todos os botões levam direto à Hotmart e disparam o `InitiateCheckout`. Pixel, Utmify e Clarity iguais aos da D3; no Clarity a sessão leva a tag `versao=d4` e o evento `clicou_checkout_<origem>`.
+- Todos os botões levam direto à Hotmart e disparam o `InitiateCheckout`. Pixel e Utmify iguais aos da D3. Clarity em projeto próprio, RESOLVE COM IA D4 (`zmscwkx84g`), desde 02/12 às 9h30; antes disso as visitas da D4 caíram no projeto da D3 (RESOLVA COM IA B, `yqguf11028`) com a tag `versao=d4`. Cada clique de compra registra o evento `clicou_checkout_<origem>`.
 - **Barra do lote:** troque `LOTE_VENDIDO` no script do fim do `index.html`. Preço ("R$ 42" e "3x de R$ 14,85") aparece no topo, na oferta e na barra fixa.
 - Assets copiados da D3 para a pasta não depender dela.
