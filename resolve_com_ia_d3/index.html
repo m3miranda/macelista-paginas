@@ -485,6 +485,8 @@
   .lote-barra__fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#60A5FA,#A5C8FF);transition:width 1.2s ease-out}
   .lote-barra__txt{font-size:13px;color:rgba(255,255,255,.72)}
   @media (prefers-reduced-motion:reduce){.lote-barra__fill{transition:none}}
+  .hero__topo{justify-content:center}
+  @media (min-width:900px){.hero__topo{display:grid;grid-template-columns:7fr 5fr;gap:56px}.hero__logo{justify-self:center}}
   @media (max-width:599px){.hero__copy{gap:10px}.lote-barra{gap:4px}.hero__copy .hero__preco{margin:0}}
   @media (max-width:599px) and (max-height:700px){.hero__onda{height:48px}}
   @media (max-width:599px) and (max-height:620px){.hero__onda{height:0;margin:0}.hero__topo{padding-bottom:12px}}
@@ -549,7 +551,6 @@
   <div class="container">
     <div class="hero__topo">
       <img class="hero__logo" src="assets/logo-branca.webp" alt="Protocolo Resolve com iA" width="946" height="341" fetchpriority="high">
-      <p class="hero__data"><strong>12 de dezembro</strong><span>Sábado · 9h às 17h (horário de Brasília) · ao vivo</span></p>
     </div>
 
     <div class="hero__grade">
