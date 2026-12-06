@@ -25,10 +25,10 @@
     @font-face { font-family: "EB Garamond"; font-style: italic; font-weight: 500; font-display: swap;
       src: url("assets/fonts/eb-garamond-italic-latin.woff2") format("woff2");
       unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-    @font-face { font-family: "EB Garamond"; font-style: normal; font-weight: 500 600; font-display: swap;
+    @font-face { font-family: "EB Garamond"; font-style: normal; font-weight: 500 800; font-display: swap;
       src: url("assets/fonts/eb-garamond-normal-latin-ext.woff2") format("woff2");
       unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-    @font-face { font-family: "EB Garamond"; font-style: normal; font-weight: 500 600; font-display: swap;
+    @font-face { font-family: "EB Garamond"; font-style: normal; font-weight: 500 800; font-display: swap;
       src: url("assets/fonts/eb-garamond-normal-latin.woff2") format("woff2");
       unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 
@@ -486,6 +486,10 @@
   .lote-barra__txt{font-size:13px;color:rgba(255,255,255,.72)}
   @media (prefers-reduced-motion:reduce){.lote-barra__fill{transition:none}}
   .hero__topo{justify-content:center}
+  .hero__h1{font-weight:800;font-size:clamp(24px,7.6vw,34px);line-height:1.12;letter-spacing:-.015em;text-wrap:initial}
+  .hero__h1-linha{display:block;white-space:nowrap}
+  .hero__h1-destaque{color:#8EC0FF;background:linear-gradient(90deg,#60A5FA,#B9D4FF);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  @media (min-width:900px){.hero__h1{font-size:50px}}
   @media (min-width:900px){.hero__topo{display:grid;grid-template-columns:7fr 5fr;gap:56px}.hero__logo{justify-self:center}}
   @media (max-width:599px){.hero__copy{gap:10px}.lote-barra{gap:4px}.hero__copy .hero__preco{margin:0}}
   @media (max-width:599px) and (max-height:700px){.hero__onda{height:48px}}
@@ -557,7 +561,7 @@
       <div class="hero__copy">
         <div class="hero__onda" aria-hidden="true"><canvas class="siri-wave" data-siri-wave></canvas></div>
         <p class="kicker hero__kicker"><span><strong>Imersão ao vivo</strong> · sábado, 12/12 · 9h às 17h</span></p>
-        <h1 class="h1">Em um dia você sai com funcionários de IA executando tarefas por você de forma automática.</h1>
+        <h1 class="h1 hero__h1"><span class="hero__h1-linha">Construa seu primeiro</span> <span class="hero__h1-linha"><span class="hero__h1-destaque">funcionário de IA</span> em 1 dia</span></h1>
         <p class="hero__sub">Um dia inteiro de implementação ao vivo. Você monta seu Perfil de Trabalho, desenvolve seus próprios agentes e sai com assistentes prontos (incluindo assistente de bolso no WhatsApp). Sem programar, só conversando.</p>
         <div class="lote-barra" role="progressbar" aria-label="Andamento do lote 2" aria-valuemin="0" aria-valuemax="100" aria-valuenow="93" aria-valuetext="93%">
           <div class="lote-barra__topo"><span>Lote 2</span><span data-lote-pct>93%</span></div>
