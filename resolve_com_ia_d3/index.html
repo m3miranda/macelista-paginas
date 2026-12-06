@@ -413,7 +413,7 @@
 
     /* ===== Barra fixa (mobile) ===== */
     .barra { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 12px;
-      height: 64px; padding: 0 var(--margem); padding-bottom: env(safe-area-inset-bottom); background: var(--papel); border-top: 1px solid var(--borda);
+      min-height: 64px; height: calc(64px + env(safe-area-inset-bottom)); padding: 8px var(--margem); padding-bottom: calc(8px + env(safe-area-inset-bottom)); background: var(--papel); border-top: 1px solid var(--borda);
       box-shadow: 0 -8px 24px -16px rgba(15,23,42,.3); transform: translateY(110%); transition: transform .25s; }
     .barra.ativa { transform: none; }
     .barra p { font-size: 14px; line-height: 1.25; color: var(--texto-apoio); }
