@@ -494,6 +494,14 @@
   .hero__lote-prazo[hidden]{display:none}
   @media (max-width:599px){.hero__lote{max-width:none}}
   .hero__micro{gap:10px 18px}
+  .hero__assinatura{display:none}
+  @media (max-width:899px){
+    .mini-autoridade{display:none}
+    .hero__assinatura{display:block;position:relative;margin:-118px 0 0;padding:28px 16px 14px;border-radius:0 0 var(--raio) var(--raio);background:linear-gradient(180deg,rgba(5,10,24,0) 0%,rgba(5,10,24,.78) 45%,rgba(5,10,24,.9) 100%);font-size:14px;line-height:1.35;color:rgba(255,255,255,.85)}
+    .hero__assinatura strong{color:#fff}
+    .hero__assinatura span{display:block;font-size:13px;color:rgba(255,255,255,.72)}
+    .hero__midia .equipe{margin-top:16px}
+  }
   .hero__h1{font-weight:800;font-size:clamp(24px,7.6vw,34px);line-height:1.12;letter-spacing:-.015em;text-wrap:initial}
   .hero__h1-linha{display:block;white-space:nowrap}
   .hero__h1-destaque{color:#8EC0FF;background:linear-gradient(90deg,#60A5FA,#B9D4FF);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
@@ -589,6 +597,7 @@
 
       <div class="hero__midia">
         <img class="hero__foto" src="assets/marcelo-ia.webp" alt="Marcelo Miranda sorrindo à mesa de trabalho, com assistentes de IA na tela do notebook" width="900" height="1124" fetchpriority="high">
+        <p class="hero__assinatura">Conduzido por <strong>Marcelo Miranda</strong><span>Estrategista de marketing e vendas, especialista em inteligência artificial</span></p>
         <div class="equipe">
           <div class="equipe__topo">
             <div class="orb" aria-hidden="true"></div>
