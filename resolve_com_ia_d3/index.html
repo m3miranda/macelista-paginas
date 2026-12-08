@@ -516,6 +516,26 @@
   @media (max-width:599px){.hero__copy{gap:16px}}
   @media (max-width:599px) and (max-height:700px){.hero__onda{height:48px}}
   @media (max-width:599px) and (max-height:620px){.hero__onda{height:0;margin:0}.hero__topo{padding-bottom:12px}}
+  /* ===== Computador (900px ou mais). O celular não muda. ===== */
+  .antes--faixa{display:none}
+  @media (min-width:900px){
+    .hero__topo{display:flex;justify-content:flex-start;padding:24px 0 0}
+    .hero__logo{width:150px;justify-self:auto}
+    .hero__grade{align-items:start;gap:64px;padding:8px 0 40px}
+    .hero__onda{height:64px;margin:0 0 4px}
+    .hero__copy{align-content:start}
+    .hero__sub{max-width:560px}
+    .hero__cta,.hero__lote{width:100%;max-width:480px}
+    .hero__cta .btn{width:100%;justify-content:center}
+    .hero__lote{animation:none;border-color:rgba(96,165,250,.4);background:rgba(96,165,250,.08)}
+    .hero__copy .antes{display:none}
+    .hero__midia{padding-top:92px}
+    .hero__midia .equipe{position:relative;left:auto;bottom:auto;width:auto;margin:-64px 28px 0;padding:14px 16px}
+    .hero__midia .equipe li{font-size:13.5px}
+    .antes--faixa{display:block;max-width:none;margin:0 0 72px;padding:20px 24px}
+    .antes--faixa ul{grid-template-columns:repeat(4,1fr);gap:24px}
+    .antes--faixa li{font-size:15px}
+  }
 </style>
 
   <script>document.documentElement.classList.add('js');</script>
@@ -585,7 +605,7 @@
         <p class="kicker hero__kicker"><span><strong>Imersão ao vivo</strong> · sábado, 12/12 · 9h às 17h</span></p>
         <h1 class="h1 hero__h1"><span class="hero__h1-linha">Construa seu primeiro</span> <span class="hero__h1-linha"><span class="hero__h1-destaque">funcionário de IA</span> em 1 dia</span></h1>
         <p class="hero__sub">Um dia inteiro de implementação ao vivo. Você monta seu Perfil de Trabalho, desenvolve seus próprios agentes e sai com assistentes prontos (incluindo assistente de bolso no WhatsApp). Sem programar, só conversando.</p>
-        <div><a class="btn btn--largo-mobile" href="#oferta" data-cta="preco" id="cta-hero">Quero montar meus assistentes <svg aria-hidden="true"><use href="#i-seta"/></svg></a></div>
+        <div class="hero__cta"><a class="btn btn--largo-mobile" href="#oferta" data-cta="preco" id="cta-hero">Quero montar meus assistentes <svg aria-hidden="true"><use href="#i-seta"/></svg></a></div>
         <div class="hero__lote">
           <span class="hero__lote-pulso" aria-hidden="true"></span>
           <p><strong><span data-l="nome">Lote 4</span>: R$ <span data-l="preco">52</span></strong><span class="hero__lote-prazo">ou <span data-l="parcela">3x de R$ 18,38</span><span data-prazo-lote> · até hoje, 23h59 (Brasília)</span></span></p>
@@ -627,6 +647,14 @@
         </div>
       </div>
     </div>
+    <div class="antes antes--faixa">
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Linguagem simples.</strong> Começa do zero, mesmo que hoje você só use a IA como buscador.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Ferramentas gratuitas</strong> na maior parte do dia, sem precisar assinar nada.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Melhor com o computador</strong> para executar, mas dá para acompanhar pelo celular.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Se não gostar,</strong> pede e eu devolvo 100% do seu investimento até o dia do evento.</span></li>
+        </ul>
+      </div>
   </div>
 </header>
 
