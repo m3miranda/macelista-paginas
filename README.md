@@ -28,3 +28,10 @@ Versão para teste contra a D3, que continua no ar sem mudanças. A H1 é a mesm
 - Todos os botões levam direto à Hotmart e disparam o `InitiateCheckout`. Pixel e Utmify iguais aos da D3. Clarity em projeto próprio, RESOLVE COM IA D4 (`zmscwkx84g`), desde 02/12 às 9h30; antes disso as visitas da D4 caíram no projeto da D3 (RESOLVA COM IA B, `yqguf11028`) com a tag `versao=d4`. Cada clique de compra registra o evento `clicou_checkout_<origem>`.
 - **Barra do lote:** troque `LOTE_VENDIDO` no script do fim do `index.html`. Preço ("R$ 42" e "3x de R$ 14,85") aparece no topo, na oferta e na barra fixa.
 - Assets copiados da D3 para a pasta não depender dela.
+
+## linksmacelista · página de links dos tutoriais
+
+Link único que vai nos PDFs: https://paginas.macelista.com.br/linksmacelista/
+
+- Botões: Instagram (@macelista), Protocolo Resolve com IA (por enquanto o Instagram, link da bio) e grupo de Marketing com IA no WhatsApp.
+- Para trocar um destino, mude só o `href` do botão no `index.html`. O link dos PDFs não muda.

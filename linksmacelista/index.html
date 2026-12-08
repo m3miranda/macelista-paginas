@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Links do Macelista</title>
+  <meta name="description" content="Instagram, Protocolo Resolve com IA e o grupo de materiais de Marketing com IA, num lugar só.">
+  <meta name="theme-color" content="#05070D">
+  <meta property="og:title" content="Links do Macelista">
+  <meta property="og:description" content="Instagram, Protocolo Resolve com IA e o grupo de materiais de Marketing com IA.">
+  <meta property="og:image" content="https://paginas.macelista.com.br/linksmacelista/assets/marcelo-ia-mini.webp">
+  <link rel="icon" href="https://macelista.com.br/resolve_com_ia_d2/assets/favicon-32.png">
+  <link rel="preload" href="assets/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face { font-family: "Inter Tight"; font-style: normal; font-weight: 400 800; font-display: swap;
+      src: url("assets/fonts/inter-tight-latin.woff2") format("woff2"); }
+
+    /* ===================================================================
+       PARA TROCAR UM DESTINO: mude só o href="..." do botão lá embaixo.
+       O link desta página nos PDFs continua o mesmo.
+       =================================================================== */
+
+    :root {
+      --noite: #05070D;
+      --primaria: #0B1F4D;
+      --gelo: #A9C8FF;
+      --texto: #F8FAFC;
+      --apoio: #B8C3D6;
+      --cta: #F5B301;
+      --cta-texto: #1A1300;
+      --cartao: rgba(255,255,255,.06);
+      --borda: rgba(169,200,255,.22);
+      --sans: "Inter Tight", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      min-height: 100vh; min-height: 100dvh;
+      font-family: var(--sans); color: var(--texto); line-height: 1.45;
+      background:
+        radial-gradient(120% 60% at 50% 0%, #132B66 0%, rgba(19,43,102,0) 70%),
+        var(--noite);
+      display: flex; justify-content: center;
+      padding: max(40px, env(safe-area-inset-top)) 20px max(32px, env(safe-area-inset-bottom));
+    }
+    main { width: 100%; max-width: 440px; display: flex; flex-direction: column; align-items: center; }
+
+    .foto {
+      width: 96px; height: 96px; border-radius: 50%; object-fit: cover;
+      border: 3px solid var(--gelo); box-shadow: 0 8px 28px -8px rgba(169,200,255,.45);
+    }
+    h1 { margin-top: 14px; font-size: 22px; font-weight: 800; letter-spacing: -.01em; }
+    .arroba { color: var(--gelo); font-weight: 600; font-size: 15px; }
+    .sub { margin-top: 10px; text-align: center; color: var(--apoio); font-size: 15px; max-width: 320px; }
+
+    nav { width: 100%; margin-top: 28px; display: flex; flex-direction: column; gap: 14px; }
+
+    .botao {
+      display: flex; align-items: center; gap: 14px;
+      min-height: 64px; padding: 14px 18px; border-radius: 14px;
+      text-decoration: none; color: var(--texto);
+      background: var(--cartao); border: 1px solid var(--borda);
+      transition: transform .12s ease, background .12s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .botao:hover { background: rgba(255,255,255,.1); }
+    .botao:active { transform: scale(.98); }
+    .botao:focus-visible { outline: 3px solid var(--cta); outline-offset: 3px; }
+    .botao.destaque { background: var(--cta); color: var(--cta-texto); border-color: transparent; }
+    .botao.destaque:hover { background: #FFC424; }
+
+    .icone { flex: 0 0 40px; width: 40px; height: 40px; border-radius: 10px;
+      display: grid; place-items: center; background: rgba(255,255,255,.08); }
+    .destaque .icone { background: rgba(0,0,0,.1); }
+    .icone svg { width: 22px; height: 22px; }
+    .texto { flex: 1; display: flex; flex-direction: column; }
+    .titulo { font-weight: 700; font-size: 16px; }
+    .desc { font-size: 13.5px; opacity: .8; }
+    .seta { flex: 0 0 auto; font-size: 20px; opacity: .6; }
+
+    footer { margin-top: 36px; color: var(--apoio); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="foto" src="assets/marcelo-ia-mini.webp" alt="Marcelo, o Macelista" width="96" height="96">
+    <h1>Marcelo</h1>
+    <p class="arroba">@macelista</p>
+    <p class="sub">Marketing e IA na prática, sem complicação. Escolha por onde quer continuar:</p>
+
+    <nav>
+      <!-- INSTAGRAM -->
+      <a class="botao destaque" href="https://instagram.com/macelista" data-link="instagram">
+        <span class="icone" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg>
+        </span>
+        <span class="texto"><span class="titulo">Siga o @macelista</span><span class="desc">Dicas de IA todos os dias no Instagram</span></span>
+        <span class="seta" aria-hidden="true">›</span>
+      </a>
+
+      <!-- PROTOCOLO RESOLVE COM IA (por enquanto: link da bio do Instagram) -->
+      <a class="botao" href="https://instagram.com/macelista" data-link="resolve">
+        <span class="icone" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L4.8 8.3l5-.7z"/></svg>
+        </span>
+        <span class="texto"><span class="titulo">Protocolo Resolve com IA</span><span class="desc">Monte assistentes de IA que trabalham por você</span></span>
+        <span class="seta" aria-hidden="true">›</span>
+      </a>
+
+      <!-- GRUPO DE MATERIAIS DE MARKETING COM IA (WhatsApp) -->
+      <a class="botao" href="https://chat.whatsapp.com/LcSlzjLkTyH1sGDpVnHc2D" data-link="grupo">
+        <span class="icone" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.6z"/></svg>
+        </span>
+        <span class="texto"><span class="titulo">Grupo de Marketing com IA</span><span class="desc">Materiais e tutoriais gratuitos no WhatsApp</span></span>
+        <span class="seta" aria-hidden="true">›</span>
+      </a>
+    </nav>
+
+    <footer>@macelista</footer>
+  </main>
+</body>
+</html>
