@@ -33,5 +33,5 @@ Versão para teste contra a D3, que continua no ar sem mudanças. A H1 é a mesm
 
 Link único que vai nos PDFs: https://paginas.macelista.com.br/linksmacelista/
 
-- Botões: Instagram (@macelista), Protocolo Resolve com IA (por enquanto o Instagram, link da bio) e grupo de Marketing com IA no WhatsApp.
+- Botões: Instagram (@macelista), Protocolo Resolve com IA (página oficial, resolve_com_ia_d3) e grupo de Marketing com IA no WhatsApp.
 - Para trocar um destino, mude só o `href` do botão no `index.html`. O link dos PDFs não muda.
