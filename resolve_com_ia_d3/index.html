@@ -492,6 +492,7 @@
   .hero__lote strong{font-size:17px;font-weight:700;color:#fff}
   .hero__lote-prazo{font-size:14px;color:#B9D4FF}
   .hero__lote-prazo[hidden]{display:none}
+  [data-l="ultimo"][hidden],[data-prazo-lote][hidden]{display:none!important}
   @media (max-width:599px){.hero__lote{max-width:none}}
   .hero__micro{gap:10px 18px}
   .antes{display:grid;gap:12px;max-width:520px;padding:16px;border:1px solid rgba(255,255,255,.14);border-radius:12px;background:rgba(255,255,255,.05)}
@@ -587,7 +588,7 @@
         <div><a class="btn btn--largo-mobile" href="#oferta" data-cta="preco" id="cta-hero">Quero montar meus assistentes <svg aria-hidden="true"><use href="#i-seta"/></svg></a></div>
         <div class="hero__lote">
           <span class="hero__lote-pulso" aria-hidden="true"></span>
-          <p><strong><span data-l="nome">Lote 4</span>: R$ <span data-l="preco">52</span></strong><span class="hero__lote-prazo" data-prazo-lote>Este valor vale até hoje, 23h59 (Brasília)</span></p>
+          <p><strong><span data-l="nome">Lote 4</span>: R$ <span data-l="preco">52</span></strong><span class="hero__lote-prazo">ou <span data-l="parcela">3x de R$ 18,38</span><span data-prazo-lote> · até hoje, 23h59 (Brasília)</span></span></p>
         </div>
         <ul class="hero__micro">
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>Certificado de 8 horas</li>
