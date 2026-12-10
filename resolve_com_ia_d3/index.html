@@ -608,7 +608,7 @@
         <div class="hero__cta"><a class="btn btn--largo-mobile" href="#oferta" data-cta="preco" id="cta-hero">Quero montar meus assistentes <svg aria-hidden="true"><use href="#i-seta"/></svg></a></div>
         <div class="hero__lote">
           <span class="hero__lote-pulso" aria-hidden="true"></span>
-          <p><strong><span data-l="nome">Lote 5</span>: R$ <span data-l="preco">57</span></strong><span class="hero__lote-prazo">ou <span data-l="parcela">em até 3x no cartão</span><span data-prazo-lote> · até hoje, 23h59 (Brasília)</span></span></p>
+          <p><strong><span data-l="nome">Lote 6</span>: R$ <span data-l="preco">62</span></strong><span class="hero__lote-prazo">ou <span data-l="parcela">12x de R$ 6,22</span><span data-prazo-lote> · até hoje, 23h59 (Brasília)</span></span></p>
         </div>
         <ul class="hero__micro">
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>Certificado de 8 horas</li>
@@ -911,9 +911,9 @@
         <div class="oferta__faixa">
         <div class="preco">
           <p class="lote-final" data-l="ultimo"><span>Último lote</span><span>R$ 97</span></p>
-          <p class="preco__rotulo"><span data-l="nome">Lote 5</span> · valor atual<span data-prazo-lote> · até hoje, 23h59 (Brasília)</span></p>
-          <p class="preco__valor"><small>R$</small><strong data-l="preco">57</strong></p>
-          <p class="preco__parcela">ou <span data-l="parcela">em até 3x no cartão</span></p>
+          <p class="preco__rotulo"><span data-l="nome">Lote 6</span> · valor atual<span data-prazo-lote> · até hoje, 23h59 (Brasília)</span></p>
+          <p class="preco__valor"><small>R$</small><strong data-l="preco">62</strong></p>
+          <p class="preco__parcela">ou <span data-l="parcela">12x de R$ 6,22</span></p>
           <p class="preco__data">12 de dezembro · 9h às 17h (horário de Brasília) · ao vivo</p>
         </div>
         <a class="btn btn--largo" href="#" data-cta="checkout">Quero montar meus assistentes <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
@@ -995,7 +995,7 @@
   <div class="onda-fundo" aria-hidden="true"><canvas class="siri-wave" data-siri-wave></canvas></div>
   <div class="container">
     <h2 class="h2" id="t-final">Na segunda-feira, o seu trabalho chega pronto para você revisar e assinar.</h2>
-    <p class="final__linha"><span data-l="nome">Lote 5</span> R$ <span data-l="preco">57</span><span data-prazo-lote> até hoje, 23h59 (Brasília)</span> · 12 de dezembro · ao vivo · garantia incondicional</p>
+    <p class="final__linha"><span data-l="nome">Lote 6</span> R$ <span data-l="preco">62</span><span data-prazo-lote> até hoje, 23h59 (Brasília)</span> · 12 de dezembro · ao vivo · garantia incondicional</p>
     <a class="btn" href="#oferta" data-cta="preco">Quero montar meus assistentes <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
   </div>
 </section>
@@ -1009,7 +1009,7 @@
 
 <!-- Barra fixa do celular -->
 <div class="barra" id="barra" aria-hidden="true">
-  <p><strong>R$ <span data-l="preco">57</span></strong><span data-l="nome">Lote 5</span> · <span data-l="parcela">em até 3x no cartão</span></p>
+  <p><strong>R$ <span data-l="preco">62</span></strong><span data-l="nome">Lote 6</span> · <span data-l="parcela">12x de R$ 6,22</span></p>
   <a class="btn" href="#oferta" data-cta="preco" tabindex="-1">Quero minha vaga</a>
 </div>
 
@@ -1122,13 +1122,13 @@
 </script>
 <script>
   /* Lotes diários. A página troca sozinha à meia-noite de Brasília.
-     Para mudar preço ou parcela, edite a tabela. parcela: null mostra "em até 3x no cartão". */
+     Para mudar preço ou parcela, edite a tabela. parcela: null mostra "em até 12x no cartão". */
   const LOTES = {
     '2026-12-06': { nome: 'Lote 2',      preco: 42, parcela: '3x de R$ 14,85' },
     '2026-12-07': { nome: 'Lote 4',      preco: 52, parcela: '3x de R$ 18,38' },
     '2026-12-08': { nome: 'Lote 4',      preco: 52, parcela: '3x de R$ 18,38' },
     '2026-12-09': { nome: 'Lote 5',      preco: 57, parcela: null },
-    '2026-12-10': { nome: 'Lote 6',      preco: 62, parcela: null },
+    '2026-12-10': { nome: 'Lote 6',      preco: 62, parcela: '12x de R$ 6,22' },
     '2026-12-11': { nome: 'Último lote', preco: 97, parcela: null, final: true },
     '2026-12-12': { nome: 'Último lote', preco: 97, parcela: null, final: true }
   };
@@ -1142,7 +1142,7 @@
       function set(chave, txt) { document.querySelectorAll('[data-l="' + chave + '"]').forEach(function (e) { e.textContent = txt; }); }
       set('nome', l.nome);
       set('preco', String(l.preco));
-      set('parcela', l.parcela || 'em até 3x no cartão');
+      set('parcela', l.parcela || 'em até 12x no cartão');
       document.querySelectorAll('[data-prazo-lote]').forEach(function (e) { e.hidden = !!l.final; });
       document.querySelectorAll('[data-l="ultimo"]').forEach(function (e) { e.hidden = !!l.final; });
     }

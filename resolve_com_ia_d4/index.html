@@ -633,7 +633,7 @@
 
         <div class="compra" id="compra-topo">
           <p class="compra__ancora" data-l="ultimo">Último lote: R$ 97</p>
-          <p class="compra__valor"><span data-l="nome">Lote 5</span><strong>R$ <span data-l="preco">57</span></strong><small>ou <span data-l="parcela">em até 3x no cartão</span></small></p>
+          <p class="compra__valor"><span data-l="nome">Lote 6</span><strong>R$ <span data-l="preco">62</span></strong><small>ou <span data-l="parcela">12x de R$ 6,22</span></small></p>
           <p class="compra__prazo" data-prazo-lote><span class="compra__pulso" aria-hidden="true"></span>Este valor vale até hoje, 23h59 (Brasília)</p>
           <a class="btn btn--largo" href="https://pay.hotmart.com/H107649934R?off=13swg88q&checkoutMode=10&bid=1795748190393" data-cta="checkout" data-origem="topo" id="cta-hero">Quero montar meus assistentes <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
           <ul class="compra__micro">
@@ -788,9 +788,9 @@
         <div class="oferta__faixa">
           <div class="preco">
             <p class="lote-final" data-l="ultimo"><span>Último lote</span><span>R$ 97</span></p>
-            <p class="preco__rotulo"><span data-l="nome">Lote 5</span> · valor atual<span data-prazo-lote> · até hoje, 23h59 (Brasília)</span></p>
-            <p class="preco__valor"><small>R$</small><strong data-l="preco">57</strong></p>
-            <p class="preco__parcela">ou <span data-l="parcela">em até 3x no cartão</span></p>
+            <p class="preco__rotulo"><span data-l="nome">Lote 6</span> · valor atual<span data-prazo-lote> · até hoje, 23h59 (Brasília)</span></p>
+            <p class="preco__valor"><small>R$</small><strong data-l="preco">62</strong></p>
+            <p class="preco__parcela">ou <span data-l="parcela">12x de R$ 6,22</span></p>
             <p class="preco__data">12 de dezembro · 9h às 17h (horário de Brasília) · ao vivo</p>
           </div>
           <a class="btn btn--largo" href="https://pay.hotmart.com/H107649934R?off=13swg88q&checkoutMode=10&bid=1795748190393" data-cta="checkout" data-origem="oferta">Quero montar meus assistentes <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
@@ -870,7 +870,7 @@
 
 <!-- Barra fixa do celular: aparece quando o botão do topo sai da tela, some na oferta -->
 <div class="barra" id="barra" aria-hidden="true">
-  <p><strong>R$ <span data-l="preco">57</span></strong><span data-l="nome">Lote 5</span> · <span data-l="parcela">em até 3x no cartão</span></p>
+  <p><strong>R$ <span data-l="preco">62</span></strong><span data-l="nome">Lote 6</span> · <span data-l="parcela">12x de R$ 6,22</span></p>
   <a class="btn" href="https://pay.hotmart.com/H107649934R?off=13swg88q&checkoutMode=10&bid=1795748190393" data-cta="checkout" data-origem="barra" tabindex="-1">Quero minha vaga</a>
 </div>
 
@@ -979,13 +979,13 @@
 </script>
 <script>
   /* Lotes diários. A página troca sozinha à meia-noite de Brasília.
-     Para mudar preço ou parcela, edite a tabela. parcela: null mostra "em até 3x no cartão". */
+     Para mudar preço ou parcela, edite a tabela. parcela: null mostra "em até 12x no cartão". */
   const LOTES = {
     '2026-12-06': { nome: 'Lote 2',      preco: 42, parcela: '3x de R$ 14,85' },
     '2026-12-07': { nome: 'Lote 4',      preco: 52, parcela: '3x de R$ 18,38' },
     '2026-12-08': { nome: 'Lote 4',      preco: 52, parcela: '3x de R$ 18,38' },
     '2026-12-09': { nome: 'Lote 5',      preco: 57, parcela: null },
-    '2026-12-10': { nome: 'Lote 6',      preco: 62, parcela: null },
+    '2026-12-10': { nome: 'Lote 6',      preco: 62, parcela: '12x de R$ 6,22' },
     '2026-12-11': { nome: 'Último lote', preco: 97, parcela: null, final: true },
     '2026-12-12': { nome: 'Último lote', preco: 97, parcela: null, final: true }
   };
@@ -999,7 +999,7 @@
       function set(chave, txt) { document.querySelectorAll('[data-l="' + chave + '"]').forEach(function (e) { e.textContent = txt; }); }
       set('nome', l.nome);
       set('preco', String(l.preco));
-      set('parcela', l.parcela || 'em até 3x no cartão');
+      set('parcela', l.parcela || 'em até 12x no cartão');
       document.querySelectorAll('[data-prazo-lote]').forEach(function (e) { e.hidden = !!l.final; });
       document.querySelectorAll('[data-l="ultimo"]').forEach(function (e) { e.hidden = !!l.final; });
     }
