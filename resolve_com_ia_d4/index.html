@@ -558,6 +558,7 @@
   .compra__pulso::after{content:"";position:absolute;inset:0;border-radius:50%;background:#60A5FA;animation:d4-pulso 1.6s ease-out infinite}
   @keyframes d4-pulso{0%{transform:scale(1);opacity:.7}100%{transform:scale(3);opacity:0}}
   @media (prefers-reduced-motion:reduce){.compra__pulso::after{animation:none}}
+  .btn.btn--encerrado,.btn.btn--encerrado:hover{background:#CBD5E1!important;color:#334155!important;box-shadow:none!important;cursor:default;pointer-events:none}
 </style>
 
   <script>document.documentElement.classList.add('js');</script>
@@ -635,7 +636,7 @@
           <p class="compra__ancora" data-l="ultimo">Último lote: R$ 97</p>
           <p class="compra__valor"><span data-l="nome">Lote 6</span><strong>R$ <span data-l="preco">62</span></strong><small>ou <span data-l="parcela">12x de R$ 6,22</span></small></p>
           <p class="compra__prazo" data-prazo-lote><span class="compra__pulso" aria-hidden="true"></span>Este valor vale até hoje, 23h59 (Brasília)</p>
-          <a class="btn btn--largo" href="https://pay.hotmart.com/H107649934R?off=13swg88q&checkoutMode=10&bid=1795748190393" data-cta="checkout" data-origem="topo" id="cta-hero">Quero montar meus assistentes <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          <a class="btn btn--encerrado btn--largo" data-cta="checkout" data-origem="topo" id="cta-hero" role="link" aria-disabled="true">Vendas encerradas</a>
           <ul class="compra__micro">
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>Garantia incondicional</li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>Gravação opcional na compra</li>
@@ -730,7 +731,7 @@
       <svg aria-hidden="true"><use href="#i-cadeado"/></svg>
       <p><strong>Com cuidado no que entra.</strong> Você aprende o que pode ir para a IA e o que fica de fora: dado de cliente, de paciente, de processo.</p>
     </div>
-    <div class="acao"><a class="btn" href="https://pay.hotmart.com/H107649934R?off=13swg88q&checkoutMode=10&bid=1795748190393" data-cta="checkout" data-origem="monta">Quero montar meus assistentes <svg aria-hidden="true"><use href="#i-seta"/></svg></a></div>
+    <div class="acao"><a class="btn btn--encerrado" data-cta="checkout" data-origem="monta" role="link" aria-disabled="true">Vendas encerradas</a></div>
   </div>
 </section>
 
@@ -793,7 +794,7 @@
             <p class="preco__parcela">ou <span data-l="parcela">12x de R$ 6,22</span></p>
             <p class="preco__data">12 de dezembro · 9h às 17h (horário de Brasília) · ao vivo</p>
           </div>
-          <a class="btn btn--largo" href="https://pay.hotmart.com/H107649934R?off=13swg88q&checkoutMode=10&bid=1795748190393" data-cta="checkout" data-origem="oferta">Quero montar meus assistentes <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          <a class="btn btn--encerrado btn--largo" data-cta="checkout" data-origem="oferta" role="link" aria-disabled="true">Vendas encerradas</a>
           <ul class="transparencia">
             <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg><span><strong>Garantia incondicional:</strong> se não gostar ou não tiver proveito, é só pedir até o dia do treinamento (12/12) que eu devolvo 100% do seu investimento.</span></li>
             <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg><span>A gravação é opcional e pode ser incluída na hora da compra.</span></li>
@@ -856,7 +857,7 @@
       <details class="pergunta"><summary>Preciso saber programar ou já ter usado IA?</summary><p>Não. O Protocolo começa do zero e não usa código. Se você já usa IA igual usa o Google, está no ponto certo.</p></details>
       <details class="pergunta"><summary>Existe garantia?</summary><p>Sim. Garantia incondicional: se não gostar ou não tiver proveito, é só pedir até o dia do treinamento (12/12) que eu devolvo 100% do seu investimento.</p></details>
     </div>
-    <div class="acao"><a class="btn" href="https://pay.hotmart.com/H107649934R?off=13swg88q&checkoutMode=10&bid=1795748190393" data-cta="checkout" data-origem="faq">Quero montar meus assistentes <svg aria-hidden="true"><use href="#i-seta"/></svg></a></div>
+    <div class="acao"><a class="btn btn--encerrado" data-cta="checkout" data-origem="faq" role="link" aria-disabled="true">Vendas encerradas</a></div>
   </div>
 </section>
 </main>
@@ -871,7 +872,7 @@
 <!-- Barra fixa do celular: aparece quando o botão do topo sai da tela, some na oferta -->
 <div class="barra" id="barra" aria-hidden="true">
   <p><strong>R$ <span data-l="preco">62</span></strong><span data-l="nome">Lote 6</span> · <span data-l="parcela">12x de R$ 6,22</span></p>
-  <a class="btn" href="https://pay.hotmart.com/H107649934R?off=13swg88q&checkoutMode=10&bid=1795748190393" data-cta="checkout" data-origem="barra" tabindex="-1">Quero minha vaga</a>
+  <a class="btn btn--encerrado" data-cta="checkout" data-origem="barra" tabindex="-1" role="link" aria-disabled="true">Vendas encerradas</a>
 </div>
 
 <script>
@@ -1005,6 +1006,14 @@
     }
     aplicar(); setInterval(aplicar, 60000);
   })();
+</script>
+<script>
+  /* Vendas encerradas em 12/12: nenhum botão leva ao checkout. */
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-cta]');
+    if (b) { e.preventDefault(); e.stopImmediatePropagation(); }
+  }, true);
+  document.querySelectorAll('[data-cta]').forEach(function (b) { b.removeAttribute('href'); });
 </script>
 </body>
 </html>
