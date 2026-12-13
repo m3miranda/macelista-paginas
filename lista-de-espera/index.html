@@ -59,7 +59,8 @@
     .lista{list-style:none;display:grid;gap:12px;margin-top:18px}
     .lista li{display:flex;gap:12px;align-items:flex-start}
     .lista li::before{content:"";flex:none;width:22px;height:22px;margin-top:3px;border-radius:50%;background:var(--laranja-claro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F26A1B' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/14px no-repeat}
-    .etapas{list-style:none;counter-reset:e;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+    .etapas{list-style:none;counter-reset:e;display:grid;grid-template-columns:1fr;gap:8px;margin-top:18px}
+    @media (min-width:560px){.etapas{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
     .etapas li{counter-increment:e;display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--linha);border-radius:12px;background:var(--cinza);font-weight:700;color:var(--tinta);font-size:17px}
     .etapas li::before{content:counter(e);display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;background:var(--laranja);color:#fff;font-size:14px;font-weight:800}
     .tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
@@ -149,7 +150,7 @@
         <li><span>Aprende um <strong>método em 6 etapas</strong>:</span></li>
       </ul>
       <ol class="etapas">
-        <li>Perguntar</li><li>Direcionar</li><li>Estruturar</li><li>Delegar</li><li>Coordenar</li><li>Entregar</li>
+        <li>Conversa intencional</li><li>Direcionamento</li><li>Estrutura</li><li>Delegação</li><li>Coordenação</li><li>Entrega e autonomia</li>
       </ol>
     </div>
   </section>
