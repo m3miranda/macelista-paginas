@@ -26,7 +26,7 @@
 
     :root{
       --laranja:#F26A1B; --laranja-escuro:#D4560C; --laranja-claro:#FFF2E9;
-      --tinta:#15171C; --texto:#3B3F48; --suave:#6B7080; --linha:#ECEDF0; --fundo:#FFFFFF; --cinza:#F7F7F9;
+      --tinta:#15171C; --verde:#16A34A; --verde-escuro:#15803D; --texto:#3B3F48; --suave:#6B7080; --linha:#ECEDF0; --fundo:#FFFFFF; --cinza:#F7F7F9;
     }
     *{box-sizing:border-box;margin:0;padding:0}
     html{-webkit-text-size-adjust:100%}
@@ -43,10 +43,10 @@
     p + p{margin-top:12px}
     strong{color:var(--tinta)}
 
-    .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:62px;padding:16px 22px;border-radius:14px;background:var(--laranja);color:#fff;font-weight:800;font-size:19px;text-decoration:none;text-align:center;box-shadow:0 10px 24px rgba(242,106,27,.28);transition:background .15s,transform .15s}
-    .btn:hover{background:var(--laranja-escuro)}
+    .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:62px;padding:16px 22px;border-radius:14px;background:var(--verde);color:#fff;font-weight:800;font-size:19px;text-decoration:none;text-align:center;box-shadow:0 10px 24px rgba(22,163,74,.28);transition:background .15s,transform .15s}
+    .btn:hover{background:var(--verde-escuro)}
     .btn:active{transform:translateY(1px)}
-    .btn svg{width:24px;height:24px;flex:none;fill:currentColor}
+    .btn svg{width:28px;height:28px;flex:none;fill:currentColor}
     .btn-nota{margin-top:12px;font-size:15px;color:var(--suave);text-align:center}
 
     /* topo */
@@ -67,7 +67,7 @@
 
     /* quem conduz */
     .autor{display:flex;gap:16px;align-items:center;margin-bottom:16px}
-    .autor img{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--laranja-claro)}
+    .autor img{width:112px;height:112px;border-radius:50%;object-fit:cover;flex:none;border:4px solid var(--laranja-claro)}
     .autor strong{display:block;font-size:20px}
     .autor span{font-size:15px;color:var(--suave)}
 
@@ -172,7 +172,7 @@
     <div class="container">
       <p class="kicker">Quem conduz</p>
       <div class="autor" style="margin-top:14px">
-        <img src="assets/marcelo-ia-mini.webp" width="84" height="84" alt="Marcelo Miranda" loading="lazy" decoding="async">
+        <img src="assets/marcelo-rosto.webp" width="112" height="112" alt="Marcelo Miranda" loading="lazy" decoding="async">
         <div><strong id="t-autor">Marcelo Miranda</strong><span>Condutor da Comunidade Resolve com iA</span></div>
       </div>
       <p>Estrategista de marketing e vendas, advogado e especialista em IA aplicada a negócios.</p>
