@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lista de espera | Protocolo Resolve com IA</title>
+  <meta name="description" content="Entre no grupo Marketing com IA e seja avisado da abertura da próxima edição do Protocolo Resolve com IA.">
+  <link rel="canonical" href="https://paginas.macelista.com.br/lista-de-espera/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://paginas.macelista.com.br/lista-de-espera/">
+  <meta property="og:title" content="Lista de espera | Protocolo Resolve com IA">
+  <meta property="og:description" content="Entre no grupo Marketing com IA e seja avisado da abertura da próxima edição do Protocolo Resolve com IA.">
+  <meta property="og:image" content="https://paginas.macelista.com.br/lista-de-espera/assets/marcelo-ia.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preload" href="assets/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <style>
+    @font-face { font-family: "Inter Tight"; font-style: normal; font-weight: 400 800; font-display: swap;
+      src: url("assets/inter-tight-latin.woff2") format("woff2");
+      unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Inter Tight"; font-style: normal; font-weight: 400 800; font-display: swap;
+      src: url("assets/inter-tight-latin-ext.woff2") format("woff2");
+      unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+
+    :root{
+      --laranja:#F26A1B; --laranja-escuro:#D4560C; --laranja-claro:#FFF2E9;
+      --tinta:#15171C; --texto:#3B3F48; --suave:#6B7080; --linha:#ECEDF0; --fundo:#FFFFFF; --cinza:#F7F7F9;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{-webkit-text-size-adjust:100%}
+    body{font-family:"Inter Tight",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fundo);color:var(--texto);font-size:18px;line-height:1.55}
+    img{display:block;max-width:100%}
+    a{color:inherit}
+    .container{width:100%;max-width:620px;margin:0 auto;padding:0 22px}
+    section{padding:44px 0}
+    section + section{border-top:1px solid var(--linha)}
+    .kicker{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--laranja)}
+    h1{font-size:clamp(30px,8.4vw,44px);line-height:1.12;font-weight:800;color:var(--tinta);letter-spacing:-.02em}
+    h1 span{color:var(--laranja)}
+    h2{font-size:clamp(24px,6.4vw,30px);line-height:1.2;font-weight:800;color:var(--tinta);letter-spacing:-.01em;margin:8px 0 16px}
+    p + p{margin-top:12px}
+    strong{color:var(--tinta)}
+
+    .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:62px;padding:16px 22px;border-radius:14px;background:var(--laranja);color:#fff;font-weight:800;font-size:19px;text-decoration:none;text-align:center;box-shadow:0 10px 24px rgba(242,106,27,.28);transition:background .15s,transform .15s}
+    .btn:hover{background:var(--laranja-escuro)}
+    .btn:active{transform:translateY(1px)}
+    .btn svg{width:24px;height:24px;flex:none;fill:currentColor}
+    .btn-nota{margin-top:12px;font-size:15px;color:var(--suave);text-align:center}
+
+    /* topo */
+    .topo{padding:36px 0 44px}
+    .marca{display:flex;align-items:center;gap:10px;margin-bottom:28px;font-size:15px;font-weight:800;color:var(--tinta);letter-spacing:-.01em}
+    .marca i{width:10px;height:10px;border-radius:50%;background:var(--laranja);box-shadow:0 0 0 5px var(--laranja-claro)}
+    .topo .sub{margin:18px 0 26px;font-size:19px;color:var(--texto)}
+
+    /* listas */
+    .lista{list-style:none;display:grid;gap:12px;margin-top:18px}
+    .lista li{display:flex;gap:12px;align-items:flex-start}
+    .lista li::before{content:"";flex:none;width:22px;height:22px;margin-top:3px;border-radius:50%;background:var(--laranja-claro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F26A1B' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/14px no-repeat}
+    .etapas{list-style:none;counter-reset:e;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+    .etapas li{counter-increment:e;display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--linha);border-radius:12px;background:var(--cinza);font-weight:700;color:var(--tinta);font-size:17px}
+    .etapas li::before{content:counter(e);display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;background:var(--laranja);color:#fff;font-size:14px;font-weight:800}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+    .tags span{padding:7px 12px;border-radius:999px;background:var(--laranja-claro);color:#9A3D05;font-size:15px;font-weight:600}
+
+    /* quem conduz */
+    .autor{display:flex;gap:16px;align-items:center;margin-bottom:16px}
+    .autor img{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--laranja-claro)}
+    .autor strong{display:block;font-size:20px}
+    .autor span{font-size:15px;color:var(--suave)}
+
+    /* depoimentos */
+    .depos{display:grid;gap:14px;margin-top:8px}
+    .depo{padding:18px;border:1px solid var(--linha);border-radius:14px;background:var(--cinza)}
+    .depo p{font-size:17px;color:var(--tinta)}
+    .depo footer{margin-top:10px;font-size:15px;color:var(--suave)}
+    .depo footer strong{color:var(--tinta)}
+
+    /* faq */
+    .faq{display:grid;gap:10px;margin-top:8px}
+    .faq details{border:1px solid var(--linha);border-radius:12px;background:#fff}
+    .faq summary{list-style:none;cursor:pointer;padding:16px 46px 16px 16px;font-weight:700;color:var(--tinta);position:relative}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary::after{content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:600;color:var(--laranja)}
+    .faq details[open] summary::after{content:"−"}
+    .faq details p{padding:0 16px 16px;font-size:17px}
+
+    .final{text-align:center;background:var(--laranja-claro);border-top:0!important}
+    .final h2{margin-top:0}
+    .final p{margin-bottom:22px}
+
+    footer.rodape{padding:28px 0 40px;text-align:center;font-size:14px;color:var(--suave)}
+    footer.rodape strong{color:var(--tinta)}
+
+    @media (min-width:700px){ body{font-size:19px} .topo{padding:56px 0 56px} section{padding:56px 0} }
+    @media (prefers-reduced-motion:reduce){ .btn{transition:none} }
+  </style>
+
+  <!-- Meta Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
+    t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '764230099626809');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=764230099626809&ev=PageView&noscript=1"></noscript>
+  <!-- Microsoft Clarity -->
+  <script>
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yqguf11028");
+    clarity("set", "versao", "lista-de-espera");
+  </script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.8 11.9 11.9 0 004.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 001.8-1.3 2.3 2.3 0 00.2-1.3c-.1-.1-.3-.2-.5-.3z"/></symbol>
+</svg>
+
+<main>
+  <!-- 1 a 3. Topo -->
+  <header class="topo">
+    <div class="container">
+      <p class="marca"><i aria-hidden="true"></i>Protocolo Resolve com IA</p>
+      <p class="kicker">Lista de espera</p>
+      <h1 style="margin-top:10px">A edição de dezembro do Protocolo Resolve com IA encerrou. <span>A próxima vem aí.</span></h1>
+      <p class="sub">Entre no grupo Marketing com IA no WhatsApp e seja avisado antes da abertura oficial, com condição de primeiro lote.</p>
+      <a class="btn" href="https://chat.whatsapp.com/LcSlzjLkTyH1sGDpVnHc2D?s=cl&amp;p=i&amp;iam=2" data-grupo="topo" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Entrar no grupo Marketing com IA</a>
+      <p class="btn-nota">Grupo gratuito no WhatsApp.</p>
+    </div>
+  </header>
+
+  <!-- 4. O que é -->
+  <section aria-labelledby="t-oque">
+    <div class="container">
+      <p class="kicker">O que é o Protocolo</p>
+      <h2 id="t-oque">Um dia ao vivo para a IA parar de só responder e começar a resolver.</h2>
+      <p>É uma imersão prática, de um dia. Você para de usar a IA só para perguntar e começa a usar para resolver o seu trabalho.</p>
+      <ul class="lista">
+        <li><span>Você sai com a IA <strong>configurada para o seu trabalho</strong>.</span></li>
+        <li><span>Monta <strong>assistentes para as tarefas</strong> que se repetem toda semana.</span></li>
+        <li><span>Aprende um <strong>método em 6 etapas</strong>:</span></li>
+      </ul>
+      <ol class="etapas">
+        <li>Perguntar</li><li>Direcionar</li><li>Estruturar</li><li>Delegar</li><li>Coordenar</li><li>Entregar</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 5. Para quem é -->
+  <section aria-labelledby="t-quem">
+    <div class="container">
+      <p class="kicker">Para quem é</p>
+      <h2 id="t-quem">Para quem tem tarefas que se repetem toda semana.</h2>
+      <p>Se você atende clientes ou trabalha numa instituição, é para você.</p>
+      <div class="tags">
+        <span>Advogado</span><span>Dentista</span><span>Psicólogo</span><span>Consultor</span><span>Corretor</span><span>Arquiteto</span><span>Engenheiro</span><span>Servidor</span><span>Professor</span><span>Saúde</span>
+      </div>
+      <p><strong>Não precisa programar.</strong> E a maior parte do dia usa ferramenta gratuita.</p>
+    </div>
+  </section>
+
+  <!-- 6. Quem conduz -->
+  <section aria-labelledby="t-autor">
+    <div class="container">
+      <p class="kicker">Quem conduz</p>
+      <div class="autor" style="margin-top:14px">
+        <img src="assets/marcelo-ia-mini.webp" width="84" height="84" alt="Marcelo Miranda" loading="lazy" decoding="async">
+        <div><strong id="t-autor">Marcelo Miranda</strong><span>Condutor da Comunidade Resolve com iA</span></div>
+      </div>
+      <p>Estrategista de marketing e vendas, advogado e especialista em IA aplicada a negócios.</p>
+      <p>Cria agentes de IA que captam e atendem clientes pelo WhatsApp para empresas, e conduz a Comunidade Resolve com iA.</p>
+    </div>
+  </section>
+
+  <!-- 7. Prova social: oculta até os 3 depoimentos serem preenchidos (tire o atributo hidden) -->
+  <section aria-labelledby="t-depo" hidden>
+    <div class="container">
+      <p class="kicker">Quem participou</p>
+      <h2 id="t-depo">O que dizem da edição de dezembro.</h2>
+      <div class="depos">
+        <blockquote class="depo">
+          <p>[PREENCHER: depoimento 1, resultado em uma ou duas frases]</p>
+          <footer><strong>[PREENCHER: nome]</strong> · [PREENCHER: profissão]</footer>
+        </blockquote>
+        <blockquote class="depo">
+          <p>[PREENCHER: depoimento 2, resultado em uma ou duas frases]</p>
+          <footer><strong>[PREENCHER: nome]</strong> · [PREENCHER: profissão]</footer>
+        </blockquote>
+        <blockquote class="depo">
+          <p>[PREENCHER: depoimento 3, resultado em uma ou duas frases]</p>
+          <footer><strong>[PREENCHER: nome]</strong> · [PREENCHER: profissão]</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Perguntas -->
+  <section aria-labelledby="t-faq">
+    <div class="container">
+      <p class="kicker">Perguntas frequentes</p>
+      <h2 id="t-faq">Antes de entrar no grupo</h2>
+      <div class="faq">
+        <details><summary>Quando será a próxima edição?</summary><p>A data ainda vai ser anunciada. Quem está no grupo fica sabendo primeiro.</p></details>
+        <details><summary>Preciso saber programar?</summary><p>Não. Tudo é feito conversando com a IA, sem código.</p></details>
+        <details><summary>O que eu recebo ao entrar no grupo?</summary><p>O aviso antecipado da abertura, a condição de primeiro lote e conteúdos práticos de marketing com IA.</p></details>
+        <details><summary>O grupo é gratuito?</summary><p>Sim. Você entra sem pagar nada.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Botão final -->
+  <section class="final" aria-labelledby="t-final">
+    <div class="container">
+      <h2 id="t-final">A próxima turma abre primeiro para quem está no grupo.</h2>
+      <p>Um clique e você entra.</p>
+      <a class="btn" href="https://chat.whatsapp.com/LcSlzjLkTyH1sGDpVnHc2D?s=cl&amp;p=i&amp;iam=2" data-grupo="final" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Quero ser avisado da próxima edição</a>
+    </div>
+  </section>
+</main>
+
+<!-- 10. Rodapé -->
+<footer class="rodape">
+  <div class="container">
+    <p><strong>Marcelo Miranda</strong> · Comunidade Resolve com iA</p>
+  </div>
+</footer>
+
+<script>
+  /* Registra a entrada no grupo como Lead no pixel e no Clarity. */
+  document.querySelectorAll('[data-grupo]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      try { fbq('track', 'Lead', { content_name: 'Lista de espera Protocolo', botao: b.dataset.grupo }); } catch (e) {}
+      try { clarity('event', 'entrou_grupo_' + b.dataset.grupo); } catch (e) {}
+    });
+  });
+</script>
+</body>
+</html>
