@@ -52,3 +52,12 @@ Página nova de venda de ingresso, no visual do vídeo do hero (creme, terracota
 Mesma oferta da `imersao-3c-va/`, com os 13 ajustes da revisão de 15/12: botão e preço na primeira tela do celular, sem sobrancelhas, a demonstração sexta/segunda como momento principal (fundo noite e mesa, fila que enche ao aparecer), time e controle juntos com carrossel no celular, ferramenta e famílias dentro do fim de semana, oferta em formato de ingresso, "Por que tão barato" junto de quem conduz, textos de botão unificados, vídeo com aviso de falha e contraste corrigido. Página cerca de 30% mais curta no celular.
 
 Dados confirmados pelo Marcelo: sem gravação; garantia até 16/01; Claude Pro ou ChatGPT Plus; família de Marketing (Salomão e 7 agentes) montada ao vivo e modelos de Atendimento e Vendas; Lote 1 R$ 27; grupo de WhatsApp, materiais e prompts. Configuração no fim do `index.html` (`CHECKOUT_URL`, `LOTE`, `LOTE_VENDIDO`, `VIDEO_VTURB`) e `CLARITY_ID` no topo. O título "menos que um lanche" troca sozinho quando `LOTE.valor` passa de R$ 30.
+
+## links · link da bio do @macelista
+
+https://paginas.macelista.com.br/links/ · hub com exatamente 3 cards, nesta ordem: Imersão 3C (primário, vai para `imersao-3c-vb`), Protocolo Resolve com iA (lista de espera) e Comunidade Resolve com iA (checkout direto da Hotmart).
+
+- Para trocar um destino, mude só o `href` do card no `index.html`, mantendo os `utm_` (source instagram, medium bio, campaign link_da_bio, content com o nome do botão).
+- Foto: recorte da foto da D3 (`marcelo-foto.webp`). Logos: Imersão 3C e Protocolo, copiados para a pasta.
+- Pixel igual ao das outras páginas; Clarity no projeto `yqguf11028` com a tag `versao=links`. Cada clique dispara `CliqueLinkBio` no Pixel (parâmetro `botao`) e `clicou_<botao>` no Clarity.
+- Sem preço em nenhum card: o valor do lote aparece só na página de destino.
