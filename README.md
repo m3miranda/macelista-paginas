@@ -36,7 +36,7 @@ Link único que vai nos PDFs: https://paginas.macelista.com.br/linksmacelista/
 - Botões: Instagram (@macelista), Protocolo Resolve com IA (página oficial, resolve_com_ia_d3) e grupo de Marketing com IA no WhatsApp.
 - Para trocar um destino, mude só o `href` do botão no `index.html`. O link dos PDFs não muda.
 
-## imersao-3c · Imersão 3C (Claude Code | Codex), 16 e 17 de janeiro de 2027
+## imersao-3c-va · Imersão 3C (Claude Code | Codex), 16 e 17 de janeiro de 2027
 
 Página nova de venda de ingresso, no visual do vídeo do hero (creme, terracota, cartões e os agentes em SVG). Da D3 vem só a parte técnica: CSS inline, fonte local pré-carregada, imagens webp com carregamento sob demanda, vídeos que só carregam no toque e Clarity depois do primeiro gesto.
 
