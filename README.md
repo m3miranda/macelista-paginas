@@ -35,3 +35,14 @@ Link único que vai nos PDFs: https://paginas.macelista.com.br/linksmacelista/
 
 - Botões: Instagram (@macelista), Protocolo Resolve com IA (página oficial, resolve_com_ia_d3) e grupo de Marketing com IA no WhatsApp.
 - Para trocar um destino, mude só o `href` do botão no `index.html`. O link dos PDFs não muda.
+
+## imersao-3c · Imersão 3C (Claude Code | Codex), 16 e 17 de janeiro de 2027
+
+Página nova de venda de ingresso, no visual do vídeo do hero (creme, terracota, cartões e os agentes em SVG). Da D3 vem só a parte técnica: CSS inline, fonte local pré-carregada, imagens webp com carregamento sob demanda, vídeos que só carregam no toque e Clarity depois do primeiro gesto.
+
+- `index.html`: página única. Tudo o que muda fica no bloco CONFIGURAÇÃO do script final: `CHECKOUT_URL`, `LOTE` (nome e preço), `LOTE_VENDIDO` (% real; 0 esconde a barra) e `VIDEO_VTURB` (código do Vturb ou do Panda; vazio usa o vídeo da própria pasta).
+- `assets/videos/imersao-3c-hero-720.mp4`: versão leve do vídeo (4,7 MB), carregada só quando a pessoa toca na capa.
+- `assets/agentes/`: os 8 agentes do vídeo.
+- Depoimentos: prints e vídeos (Panda) do Protocolo Resolve com IA, identificados como imersão anterior.
+- Clarity: preencher `CLARITY_ID` no topo do `index.html`.
+- Pendências marcadas em amarelo na própria página (classe `pend`): gravação, grupo e materiais, garantia, custo da ferramenta, requisitos do computador, programação dos dias, próximo lote e o que sai montado.
