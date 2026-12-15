@@ -55,7 +55,7 @@ Dados confirmados pelo Marcelo: sem gravação; garantia até 16/01; Claude Pro 
 
 ## links · link da bio do @macelista
 
-https://paginas.macelista.com.br/links/ · hub com exatamente 3 cards, nesta ordem: Imersão 3C (primário, vai para `imersao-3c-vb`), Protocolo Resolve com iA (lista de espera) e Comunidade Resolve com iA (checkout direto da Hotmart).
+https://paginas.macelista.com.br/links/ · hub com 4 cards, nesta ordem: Imersão 3C (primário, fundo escuro com borda e botão terracota, vai para `imersao-3c-vb`), Protocolo Resolve com iA (lista de espera), Comunidade Resolve com iA (checkout direto da Hotmart, ícone `icone-comunidade.webp`) e Falar com Salomão (WhatsApp 5561998851281 com a mensagem "Vim do Instagram e quero falar sobre os cursos do Macelista.", sem UTM).
 
 - Para trocar um destino, mude só o `href` do card no `index.html`, mantendo os `utm_` (source instagram, medium bio, campaign link_da_bio, content com o nome do botão).
 - Foto: recorte da foto da D3 (`marcelo-foto.webp`). Logos: Imersão 3C e Protocolo, copiados para a pasta.
