@@ -46,3 +46,9 @@ Página nova de venda de ingresso, no visual do vídeo do hero (creme, terracota
 - Depoimentos: prints e vídeos (Panda) do Protocolo Resolve com IA, identificados como imersão anterior.
 - Clarity: preencher `CLARITY_ID` no topo do `index.html`.
 - Pendências marcadas em amarelo na própria página (classe `pend`): gravação, grupo e materiais, garantia, custo da ferramenta, requisitos do computador, programação dos dias, próximo lote e o que sai montado.
+
+## imersao-3c-vb · versão B da Imersão 3C (revisão de design aplicada)
+
+Mesma oferta da `imersao-3c-va/`, com os 13 ajustes da revisão de 15/12: botão e preço na primeira tela do celular, sem sobrancelhas, a demonstração sexta/segunda como momento principal (fundo noite e mesa, fila que enche ao aparecer), time e controle juntos com carrossel no celular, ferramenta e famílias dentro do fim de semana, oferta em formato de ingresso, "Por que tão barato" junto de quem conduz, textos de botão unificados, vídeo com aviso de falha e contraste corrigido. Página cerca de 30% mais curta no celular.
+
+Dados confirmados pelo Marcelo: sem gravação; garantia até 16/01; Claude Pro ou ChatGPT Plus; família de Marketing (Salomão e 7 agentes) montada ao vivo e modelos de Atendimento e Vendas; Lote 1 R$ 27; grupo de WhatsApp, materiais e prompts. Configuração no fim do `index.html` (`CHECKOUT_URL`, `LOTE`, `LOTE_VENDIDO`, `VIDEO_VTURB`) e `CLARITY_ID` no topo. O título "menos que um lanche" troca sozinho quando `LOTE.valor` passa de R$ 30.
