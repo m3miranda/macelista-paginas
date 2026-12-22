@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VPS para usar com IA: contrate e crie sua chave SSH | @macelista</title>
+<meta name="description" content="Guia para iniciantes: contrate uma VPS na Hostinger no plano mensal e deixe a chave SSH pronta para a sua inteligência artificial.">
+<link rel="canonical" href="https://paginas.macelista.com.br/vps-hostinger/">
+<meta property="og:title" content="VPS para usar com IA">
+<meta property="og:description" content="Do zero à chave SSH, passo a passo e sem complicação.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://paginas.macelista.com.br/vps-hostinger/">
+<style>
+:root{--tinta:#222;--suave:#5a5a5a;--linha:#b9b9b9;--verde:#0b7a83;--claro:#e6f3f3;--cinza:#f4f5f5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--tinta);font:18px/1.6 Arial,Helvetica,sans-serif;-webkit-text-size-adjust:100%}
+.folha{max-width:780px;margin:0 auto;padding:28px 24px 40px}
+.topo{border-bottom:1px solid var(--linha);padding-bottom:14px;font-size:16px}
+h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
+h1{font-size:38px;margin-top:30px}
+h2{font-size:32px}
+h3{font-size:21px;margin-top:44px}
+.sub{font-style:italic;color:var(--suave);font-size:21px;margin:8px 0 28px}
+section{border-top:1px solid var(--linha);margin-top:60px;padding-top:36px}
+p{margin:12px 0}
+a{color:var(--verde)}
+ol,ul{padding-left:24px;margin:12px 0}
+li{margin:8px 0}
+figure{margin:20px 0 0}
+figure img{display:block;max-width:100%;height:auto;margin:0 auto;border:1px solid #d9d9d9;border-radius:8px}
+figure svg{display:block;width:100%;height:auto}
+table{width:100%;border-collapse:collapse;margin:20px 0}
+th,td{text-align:left;vertical-align:top;padding:11px 8px;border-bottom:1px solid var(--linha)}
+th{border-bottom:1.5px solid var(--tinta)}
+.quadro{border:1px solid #8b8b8b;padding:18px 22px;margin:28px 0}
+.quadro h3{margin-top:0}
+.quadro>:last-child{margin-bottom:0}
+.cmd{display:flex;align-items:center;gap:12px;background:var(--cinza);border-left:4px solid var(--verde);padding:12px 12px 12px 16px;margin:12px 0}
+.cmd code{flex:1;min-width:0;font:16px/1.5 Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.cmd button{flex:none;min-height:44px;padding:0 16px;font:bold 15px Arial,Helvetica,sans-serif;color:#fff;background:var(--verde);border:0;border-radius:6px;cursor:pointer}
+.cmd button:hover{background:#085f66}
+button:focus-visible,a:focus-visible{outline:3px solid var(--tinta);outline-offset:2px}
+.sis{font-weight:bold;margin:20px 0 0}
+.lista{list-style:none;padding:0}
+.lista label{display:flex;gap:12px;align-items:flex-start;cursor:pointer}
+.lista input{flex:none;width:21px;height:21px;margin:4px 0 0;accent-color:var(--verde)}
+.fim{text-align:center;padding:44px 0 8px}
+.fim .sub{margin-bottom:20px}
+.seguir{display:inline-block;background:var(--verde);color:#fff;text-decoration:none;font-weight:bold;padding:14px 30px;border-radius:6px}
+footer{border-top:1px solid var(--linha);margin-top:44px;padding-top:14px;font-size:16px;font-weight:bold}
+@media(max-width:560px){
+body{font-size:17px}.folha{padding:20px 18px 32px}h1{font-size:31px}h2{font-size:27px}.sub{font-size:19px}
+.cmd{flex-direction:column;align-items:stretch}.quadro{padding:16px}th,td{padding:10px 5px;font-size:16px}
+}
+</style>
+</head>
+<body>
+<main class="folha">
+<div class="topo"><strong>Guia</strong> | VPS para usar com IA</div>
+
+<h1>Sua VPS pronta para a IA</h1>
+<p class="sub">Da contratação à chave SSH, um clique por vez</p>
+
+<p>VPS é um computador alugado que fica na internet, ligado 24 horas por dia. Você usa o seu computador de casa para dar as ordens, e ela continua trabalhando quando você desliga tudo.</p>
+
+<figure>
+<svg viewBox="0 0 720 210" role="img" aria-label="Você pede, a IA executa e a VPS mantém tudo funcionando 24 horas">
+<g fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<rect x="50" y="48" width="130" height="84" rx="7" fill="#fff"/><path d="M34 146h162l-11-14H45z" fill="#d6d8d8"/>
+<circle cx="360" cy="94" r="48" fill="#0b7a83"/>
+<rect x="545" y="38" width="120" height="34" rx="5" fill="#fff"/><rect x="545" y="77" width="120" height="34" rx="5" fill="#d6d8d8"/><rect x="545" y="116" width="120" height="34" rx="5" fill="#fff"/>
+<path d="M216 94h72m-10-8 10 8-10 8M428 94h92m-10-8 10 8-10 8" stroke-width="2.5"/>
+<path d="M600 55h48M600 94h48M600 133h48" stroke-width="2.5"/>
+</g>
+<g fill="#0b7a83"><circle cx="566" cy="55" r="6"/><circle cx="566" cy="94" r="6"/><circle cx="566" cy="133" r="6"/><rect x="68" y="66" width="70" height="8" rx="4"/><rect x="68" y="84" width="94" height="8" rx="4" opacity=".4"/></g>
+<text x="360" y="105" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="32" fill="#fff">IA</text>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="21" fill="#222" text-anchor="middle"><text x="115" y="188">Você pede</text><text x="360" y="188">A IA executa</text><text x="605" y="188">A VPS não para</text></g>
+</svg>
+</figure>
+
+<h3>Por que juntar a VPS com a IA</h3>
+<ul>
+<li><strong>Funciona sem você.</strong> Um atendimento automático pode responder um cliente às 3h da manhã.</li>
+<li><strong>A IA faz a parte técnica.</strong> Com acesso à VPS, ela instala programas e corrige erros a partir do que você pede em português.</li>
+<li><strong>Tudo em um lugar.</strong> Automações, sites e agentes ficam no mesmo servidor.</li>
+</ul>
+<p>A assinatura da IA (Claude, ChatGPT ou outra) é paga à parte.</p>
+
+<section>
+<h2>1. Contrate a VPS</h2>
+<p class="sub">Plano KVM 1, pago mês a mês</p>
+
+<table>
+<thead><tr><th>KVM 1</th><th>1 mês</th><th>24 meses</th></tr></thead>
+<tbody>
+<tr><td><strong>Você paga hoje</strong></td><td>R$ 39,99</td><td>R$ 719,76</td></tr>
+<tr><td><strong>Depois, por mês</strong></td><td>R$ 87,99</td><td>R$ 59,99</td></tr>
+</tbody>
+</table>
+<p><strong>Atenção:</strong> o mensal é o mais barato para começar, mas o preço sobe no segundo mês. Se for só um teste, desative a renovação automática no painel depois da compra.</p>
+<p>O KVM 1 tem 4 GB de memória e 50 GB de espaço. É suficiente para começar, e dá para aumentar depois.</p>
+<p><small>Preços vistos em 22/12/2026. Confira o valor no carrinho antes de pagar.</small></p>
+
+<h3>Escolha o KVM 1</h3>
+<p>Abra a <a href="https://www.hostinger.com/br/servidor-vps" target="_blank" rel="noopener">página de VPS da Hostinger</a> e clique em <strong>Escolher plano</strong> no KVM 1.</p>
+<figure><img src="assets/01-plano.webp" width="676" height="315" alt="Cartão do plano KVM 1 com o botão Escolher plano destacado"></figure>
+
+<h3>Mude o período para 1 mês</h3>
+<p>O site abre com 24 meses marcados. Clique em <strong>Período</strong> e escolha <strong>1 mês</strong>.</p>
+<figure><img loading="lazy" src="assets/02-periodo.webp" width="570" height="345" alt="Lista de períodos com 1 mês destacado"></figure>
+
+<h3>Confira o valor</h3>
+<p>Deixe o backup diário desmarcado, porque ele é cobrado à parte. O semanal já vem incluído.</p>
+<figure><img loading="lazy" src="assets/03-valor.webp" width="570" height="545" alt="Carrinho com 1 mês selecionado e total de R$ 39,99"></figure>
+
+<h3>Escolha o Brasil</h3>
+<p>Quanto mais perto o servidor, mais rápida a resposta.</p>
+<figure><img loading="lazy" src="assets/04-brasil.webp" width="570" height="400" alt="Lista de localizações com Brasil destacado"></figure>
+
+<h3>Clique em Continuar</h3>
+<figure><img loading="lazy" src="assets/05-continuar.webp" width="420" height="500" alt="Resumo do pedido com o botão Continuar destacado"></figure>
+
+<h3>Faça seu cadastro</h3>
+<figure><img loading="lazy" src="assets/06-cadastro.webp" width="484" height="623" alt="Tela de cadastro da Hostinger"></figure>
+
+<h3>Conclua o pagamento</h3>
+<figure><img loading="lazy" src="assets/07-pix.webp" width="550" height="355" alt="Opção de pagamento por Pix"></figure>
+<figure><img loading="lazy" src="assets/08-qr.webp" width="482" height="640" alt="Tela do Pix com espaço do QR Code"></figure>
+</section>
+
+<section>
+<h2>2. Prepare o servidor</h2>
+<p class="sub">Depois do pagamento, a Hostinger abre esta configuração</p>
+<p>Se ela não abrir sozinha, entre em <a href="https://hpanel.hostinger.com/" target="_blank" rel="noopener">hpanel.hostinger.com</a>, que é o painel da sua conta.</p>
+
+<h3>Confirme o Brasil</h3>
+<p>O painel pode perguntar o local de novo. Escolha <strong>Brasil</strong> e clique em <strong>Próximo</strong>.</p>
+<figure><img loading="lazy" src="assets/09-local.webp" width="500" height="335" alt="Escolha do local do servidor com Brasil selecionado"></figure>
+
+<h3>Escolha o Ubuntu</h3>
+<p>Ubuntu é o sistema do servidor, como o Windows é o sistema de muitos computadores. É gratuito e muito usado em servidores.</p>
+<figure><img loading="lazy" src="assets/10-ubuntu.webp" width="1054" height="520" alt="Lista de sistemas com Ubuntu destacado"></figure>
+<p>Mantenha a versão com <strong>LTS</strong> no nome, que recebe atualizações por mais tempo, e clique em <strong>Selecionar</strong>.</p>
+<figure><img loading="lazy" src="assets/11-versao.webp" width="575" height="417" alt="Janela do Ubuntu com o botão Selecionar destacado"></figure>
+<p>Você vai chegar à tela <strong>Deixe seu acesso VPS seguro</strong>. Deixe essa tela aberta e siga para a próxima parte.</p>
+</section>
+
+<section>
+<h2>3. Crie sua chave SSH</h2>
+<p class="sub">É ela que permite à IA entrar no servidor</p>
+
+<p>SSH é o jeito seguro de acessar um servidor à distância. Em vez de digitar uma senha, você usa um par de arquivos que se completam:</p>
+
+<figure>
+<svg viewBox="0 0 720 250" role="img" aria-label="A chave privada fica no seu computador e a chave pública vai para a VPS">
+<g fill="none" stroke="#222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="120" cy="80" r="33" fill="#0b7a83"/><circle cx="120" cy="80" r="11" fill="#fff"/>
+<path d="M153 80h97M224 80v24M246 80v20" stroke-width="9" stroke="#0b7a83"/>
+<path d="M310 80h96m-11-9 11 9-11 9" stroke-width="2.5"/>
+<path d="M509 66V46a31 31 0 0 1 62 0v20"/><rect x="487" y="66" width="106" height="74" rx="9" fill="#d6d8d8"/>
+<circle cx="540" cy="97" r="8" fill="#222"/><path d="M540 101v18" stroke-width="6"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" fill="#222" text-anchor="middle"><g font-weight="bold" font-size="23"><text x="180" y="184">Chave privada</text><text x="540" y="184">Chave pública</text></g><g font-size="20"><text x="180" y="215">Fica no seu computador</text><text x="540" y="215">Vai para a VPS</text></g></g>
+</svg>
+</figure>
+
+<table>
+<thead><tr><th>Arquivo</th><th>O que é</th><th>Pode mostrar?</th></tr></thead>
+<tbody>
+<tr><td><strong>id_ed25519</strong></td><td>Chave privada. Abre a porta.</td><td><strong>Nunca</strong></td></tr>
+<tr><td><strong>id_ed25519.pub</strong></td><td>Chave pública. É a fechadura.</td><td>Sim. Vai para a Hostinger.</td></tr>
+</tbody>
+</table>
+
+<h3>Abra o terminal</h3>
+<p>O terminal é uma janela do computador onde você escreve comandos.</p>
+<ul>
+<li><strong>Mac:</strong> aperte <strong>Command + Espaço</strong>, digite <strong>Terminal</strong> e aperte Enter.</li>
+<li><strong>Windows:</strong> clique em <strong>Iniciar</strong>, digite <strong>PowerShell</strong> e aperte Enter.</li>
+</ul>
+
+<h3>Crie o par de chaves</h3>
+<p>Copie o comando, cole no terminal e aperte Enter. É igual no Mac e no Windows.</p>
+<div class="cmd"><code>ssh-keygen -t ed25519</code><button type="button">Copiar</button></div>
+<p>O terminal faz algumas perguntas em inglês. Aperte <strong>Enter</strong> em cada uma, sem escrever nada:</p>
+<ol>
+<li>Onde salvar o arquivo: <strong>Enter</strong></li>
+<li>Senha da chave: <strong>Enter</strong></li>
+<li>Repetir a senha: <strong>Enter</strong></li>
+</ol>
+<p>Pronto: quando aparecer um desenho feito de símbolos, a chave foi criada. Como ela ficou sem senha própria, mantenha seu computador protegido com senha.</p>
+<div class="quadro">
+<p><strong>Apareceu "Overwrite (y/n)?"</strong> Você já tem uma chave neste computador. Digite <strong>n</strong>, aperte Enter e use a que já existe, no próximo passo.</p>
+</div>
+
+<h3>Copie a chave pública</h3>
+<p>Este comando copia a chave certa. Nada aparece na tela, e isso é normal.</p>
+<p class="sis">Mac</p>
+<div class="cmd"><code>pbcopy &lt; ~/.ssh/id_ed25519.pub</code><button type="button">Copiar</button></div>
+<p class="sis">Windows</p>
+<div class="cmd"><code>Get-Content "$HOME\.ssh\id_ed25519.pub" | Set-Clipboard</code><button type="button">Copiar</button></div>
+
+<h3>Cole na Hostinger</h3>
+<p>Volte à tela da Hostinger e clique em <strong>Adicionar chave</strong>.</p>
+<figure><img loading="lazy" src="assets/12-chave.webp" width="520" height="265" alt="Tela de acesso com o botão Adicionar chave destacado"></figure>
+<ol>
+<li>Clique no campo <strong>Conteúdo da chave SSH</strong> e cole com <strong>Command + V</strong> (Mac) ou <strong>Ctrl + V</strong> (Windows).</li>
+<li>Confira se o texto começa com <strong>ssh-ed25519</strong>. Se começar com outra coisa, copie de novo.</li>
+<li>Em <strong>Nome</strong>, escreva algo como <strong>meu computador</strong>.</li>
+<li>Clique em <strong>Salvar</strong>.</li>
+</ol>
+<figure><img loading="lazy" src="assets/13-colar.webp" width="450" height="423" alt="Formulário para colar a chave SSH, com o campo de conteúdo destacado"></figure>
+
+<h3>Crie a senha root</h3>
+<p>Root é o usuário principal do servidor. Clique em <strong>Gerar</strong> para criar uma senha forte e guarde em lugar seguro. Ela é sua entrada reserva. Depois, clique em <strong>Próximo</strong> e espere a instalação terminar.</p>
+<figure><img loading="lazy" src="assets/14-senha.webp" width="520" height="265" alt="Campo Senha root e botão Gerar destacados"></figure>
+<p>Já passou dessa tela? No painel, abra <strong>VPS</strong>, entre no seu servidor e adicione a chave em <strong>Configurações</strong>, na aba de chaves SSH.</p>
+</section>
+
+<section>
+<h2>4. Teste a conexão</h2>
+<p class="sub">Um minuto para saber se deu certo</p>
+<ol>
+<li>No painel da Hostinger, abra <strong>VPS</strong>, entre no seu servidor e copie o <strong>endereço IP</strong>. É o número que identifica seu servidor na internet, parecido com 203.0.113.10.</li>
+<li>No terminal, cole o comando abaixo e troque <strong>SEU_IP</strong> pelo número que você copiou.</li>
+</ol>
+<div class="cmd"><code>ssh root@SEU_IP</code><button type="button">Copiar</button></div>
+<ol start="3">
+<li>Na primeira vez, o terminal pergunta se você confia no servidor. Digite <strong>yes</strong> e aperte Enter.</li>
+<li>Se a linha mudar para algo que começa com <strong>root@</strong>, você está dentro da sua VPS.</li>
+<li>Para sair, digite <strong>exit</strong> e aperte Enter.</li>
+</ol>
+<div class="quadro">
+<h3>Se não funcionar</h3>
+<ul>
+<li><strong>Pediu senha:</strong> a chave não foi reconhecida. Copie a chave pública outra vez e confira se ela foi salva na Hostinger.</li>
+<li><strong>"Connection refused" ou "timed out":</strong> o servidor pode ainda estar ligando. Espere alguns minutos, confira o IP e tente de novo.</li>
+</ul>
+</div>
+</section>
+
+<section>
+<h2>5. Entregue o acesso à IA</h2>
+<p class="sub">Diga onde a chave está, sem mostrar o que há nela</p>
+<p>A IA que roda no seu computador, como o Claude Code ou o Codex, consegue usar a chave que já está nele. Basta informar o IP e o caminho do arquivo. Troque <strong>SEU_IP</strong> e envie:</p>
+<div class="cmd"><code>Tenho uma VPS com Ubuntu. O IP é SEU_IP e o usuário é root. Minha chave SSH está neste computador, em ~/.ssh/id_ed25519. Conecte por SSH e me diga, em linguagem simples, se o servidor está funcionando e quanto espaço livre ele tem. Não mostre o conteúdo da chave e não altere nada ainda.</code><button type="button">Copiar</button></div>
+<p><strong>Nunca cole a chave privada em uma conversa,</strong> nem envie por e-mail ou WhatsApp. Quem tiver esse arquivo consegue entrar no seu servidor.</p>
+
+<div class="quadro">
+<h3>Confira se está tudo pronto</h3>
+<ul class="lista">
+<li><label><input type="checkbox"><span>Minha VPS está ativa, com Ubuntu</span></label></li>
+<li><label><input type="checkbox"><span>Anotei o endereço IP</span></label></li>
+<li><label><input type="checkbox"><span>Guardei a senha root em lugar seguro</span></label></li>
+<li><label><input type="checkbox"><span>Minha chave pública está salva na Hostinger</span></label></li>
+<li><label><input type="checkbox"><span>O teste de conexão funcionou</span></label></li>
+</ul>
+</div>
+</section>
+
+<section class="fim">
+<h2>Continua ao vivo com Marcelo Miranda</h2>
+<p class="sub">Siga @macelista</p>
+<a class="seguir" href="https://www.instagram.com/macelista/" target="_blank" rel="noopener">Seguir no Instagram</a>
+</section>
+
+<footer>@Macelista</footer>
+</main>
+<script>
+document.querySelectorAll('.cmd button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var c=b.parentNode.querySelector('code');
+    function ok(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar'},1800)}
+    function manual(){var r=document.createRange();r.selectNodeContents(c);var s=getSelection();s.removeAllRanges();s.addRange(r)}
+    if(navigator.clipboard){navigator.clipboard.writeText(c.textContent).then(ok,manual)}else{manual()}
+  });
+});
+</script>
+</body>
+</html>

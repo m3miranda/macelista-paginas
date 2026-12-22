@@ -61,3 +61,10 @@ https://paginas.macelista.com.br/links/ · hub com 4 cards, nesta ordem: Imersã
 - Foto: recorte da foto da D3 (`marcelo-foto.webp`). Logos: Imersão 3C e Protocolo, copiados para a pasta.
 - Pixel igual ao das outras páginas; Clarity no projeto `yqguf11028` com a tag `versao=links`. Cada clique dispara `CliqueLinkBio` no Pixel (parâmetro `botao`) e `clicou_<botao>` no Clarity.
 - Sem preço em nenhum card: o valor do lote aparece só na página de destino.
+
+## vps-hostinger · guia público da VPS e da chave SSH
+
+https://paginas.macelista.com.br/vps-hostinger/ · passo a passo para iniciantes: contratar o KVM 1 mensal, instalar o Ubuntu, criar a chave SSH, testar e informar o acesso à IA. Página única com CSS inline, visual minimalista (preto, cinza e verde-azulado), sem Pixel nem Clarity.
+
+- Prints em `assets/`, sem CPF, e-mail, IP ou QR Code reais.
+- Preços vistos em 22/12/2026: ao mudar, atualize a tabela da parte 1 e a data.
