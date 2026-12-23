@@ -788,6 +788,7 @@
       if (!window.clarity) return;
       var q = new URLSearchParams(location.search);
       ['utm_source', 'utm_campaign', 'utm_medium', 'utm_content', 'utm_term'].forEach(function (k) { var v = q.get(k); if (v) clarity('set', k, v.slice(0, 200)); });
+      clarity('set', 'versao', 'va');
     }, 500);
   });
 </script>
