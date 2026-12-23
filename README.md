@@ -36,7 +36,7 @@ Link único que vai nos PDFs: https://paginas.macelista.com.br/linksmacelista/
 - Botões: Instagram (@macelista), Protocolo Resolve com IA (página oficial, resolve_com_ia_d3) e grupo de Marketing com IA no WhatsApp.
 - Para trocar um destino, mude só o `href` do botão no `index.html`. O link dos PDFs não muda.
 
-## imersao-3c-va · Imersão 3C (Claude Code | Codex), 30 e 31 de janeiro de 2027
+## imersao-3c-va · Imersão 3C (Claude Code | Codex), 23 e 24 de janeiro de 2027
 
 Página nova de venda de ingresso, no visual do vídeo do hero (creme, terracota, cartões e os agentes em SVG). Da D3 vem só a parte técnica: CSS inline, fonte local pré-carregada, imagens webp com carregamento sob demanda, vídeos que só carregam no toque e Clarity depois do primeiro gesto.
 
@@ -51,7 +51,7 @@ Página nova de venda de ingresso, no visual do vídeo do hero (creme, terracota
 
 Mesma oferta da `imersao-3c-va/`, com os 13 ajustes da revisão de 15/12: botão e preço na primeira tela do celular, sem sobrancelhas, a demonstração sexta/segunda como momento principal (fundo noite e mesa, fila que enche ao aparecer), time e controle juntos com carrossel no celular, ferramenta e famílias dentro do fim de semana, oferta em formato de ingresso, "Por que tão barato" junto de quem conduz, textos de botão unificados, vídeo com aviso de falha e contraste corrigido. Página cerca de 30% mais curta no celular.
 
-Dados confirmados pelo Marcelo: sem gravação; garantia até 30/01; Claude Pro ou ChatGPT Plus; família de Marketing (Salomão e 7 agentes) montada ao vivo e modelos de Atendimento e Vendas; Lote 1 R$ 27; grupo de WhatsApp, materiais e prompts. Configuração no fim do `index.html` (`CHECKOUT_URL`, `LOTE`, `LOTE_VENDIDO`, `VIDEO_VTURB`) e `CLARITY_ID` no topo. O título "menos que um lanche" troca sozinho quando `LOTE.valor` passa de R$ 30.
+Dados confirmados pelo Marcelo: sem gravação; garantia até 23/01; Claude Pro ou ChatGPT Plus; família de Marketing (Salomão e 7 agentes) montada ao vivo e modelos de Atendimento e Vendas; Lote 1 R$ 27; grupo de WhatsApp, materiais e prompts. Configuração no fim do `index.html` (`CHECKOUT_URL`, `LOTE`, `LOTE_VENDIDO`, `VIDEO_VTURB`) e `CLARITY_ID` no topo. O título "menos que um lanche" troca sozinho quando `LOTE.valor` passa de R$ 30.
 
 ## links · link da bio do @macelista
 
